@@ -1,0 +1,17 @@
+# Dependencias (se regeneran con npm install)
+node_modules/
+
+# Logs y trazabilidad de conversaciones (datos de prueba, no código)
+logs/
+*.log
+
+# Variables de entorno
+.env
+.env.local
+
+# Configuración local de Claude Code
+.claude/
+
+# Sistema
+.DS_Store
+Thumbs.db
