@@ -1,0 +1,142 @@
+[
+  {
+    "nombre": "Escritorio Ejecutivo Bogotá",
+    "categoria": "Escritorios",
+    "precio": 890000,
+    "stock": 12,
+    "descripcion": "Ideal si necesitas un puesto de trabajo amplio para recibir clientes o manejar varios monitores sin sentirte apretado."
+  },
+  {
+    "nombre": "Escritorio Compacto Urbano",
+    "categoria": "Escritorios",
+    "precio": 420000,
+    "stock": 25,
+    "descripcion": "Pensado para oficinas pequeñas o home office donde el espacio es limitado pero no quieres sacrificar comodidad."
+  },
+  {
+    "nombre": "Escritorio Ajustable en Altura ErgoLift",
+    "categoria": "Escritorios",
+    "precio": 1450000,
+    "stock": 8,
+    "descripcion": "Perfecto para quienes pasan muchas horas sentados y quieren alternar entre trabajar de pie y sentado para cuidar la espalda."
+  },
+  {
+    "nombre": "Silla Gerencial Confort Plus",
+    "categoria": "Sillas",
+    "precio": 650000,
+    "stock": 18,
+    "descripcion": "Recomendada para jornadas largas frente al computador, con soporte lumbar para que el dolor de espalda no sea un problema."
+  },
+  {
+    "nombre": "Silla Operativa Básica Andina",
+    "categoria": "Sillas",
+    "precio": 210000,
+    "stock": 40,
+    "descripcion": "La opción ideal si necesitas equipar varios puestos de trabajo sin salirte del presupuesto."
+  },
+  {
+    "nombre": "Silla Ergonómica MallaFlex",
+    "categoria": "Sillas",
+    "precio": 780000,
+    "stock": 15,
+    "descripcion": "Diseñada para quienes buscan buena ventilación y ajuste fino de altura y brazos durante todo el día laboral."
+  },
+  {
+    "nombre": "Silla de Visita Apilable",
+    "categoria": "Sillas",
+    "precio": 150000,
+    "stock": 60,
+    "descripcion": "Práctica para salas de espera o reuniones grandes, ya que se apila fácil y libera espacio cuando no se usa."
+  },
+  {
+    "nombre": "Archivador Metálico 4 Gavetas",
+    "categoria": "Almacenamiento",
+    "precio": 560000,
+    "stock": 10,
+    "descripcion": "Útil si manejas mucha documentación física y necesitas mantenerla organizada y bajo llave."
+  },
+  {
+    "nombre": "Estantería Modular Multiusos",
+    "categoria": "Almacenamiento",
+    "precio": 380000,
+    "stock": 20,
+    "descripcion": "Se adapta a distintos espacios para guardar desde carpetas hasta insumos de oficina sin ocupar mucho piso."
+  },
+  {
+    "nombre": "Locker Metálico 6 Puertas",
+    "categoria": "Almacenamiento",
+    "precio": 920000,
+    "stock": 7,
+    "descripcion": "Pensado para equipos donde cada persona necesita su propio espacio privado para guardar pertenencias."
+  },
+  {
+    "nombre": "Mesa de Juntas Rectangular 6 Puestos",
+    "categoria": "Salas de Reunión",
+    "precio": 1350000,
+    "stock": 5,
+    "descripcion": "Ideal para reuniones de equipo o con clientes donde varias personas necesitan sentarse cómodamente a conversar."
+  },
+  {
+    "nombre": "Mesa de Juntas Redonda 4 Puestos",
+    "categoria": "Salas de Reunión",
+    "precio": 780000,
+    "stock": 9,
+    "descripcion": "Perfecta para reuniones más informales o espacios pequeños que buscan fomentar la conversación cara a cara."
+  },
+  {
+    "nombre": "Panel Divisorio Acústico",
+    "categoria": "Divisiones",
+    "precio": 310000,
+    "stock": 22,
+    "descripcion": "Ayuda a reducir el ruido y dar privacidad visual entre puestos de trabajo sin cerrar completamente el espacio."
+  },
+  {
+    "nombre": "Módulo de Trabajo Colaborativo 4 Puestos",
+    "categoria": "Escritorios",
+    "precio": 2100000,
+    "stock": 4,
+    "descripcion": "Diseñado para equipos que trabajan en conjunto y necesitan compartir espacio manteniendo cada uno su área."
+  },
+  {
+    "nombre": "Silla Gamer / Estudio ProDesk",
+    "categoria": "Sillas",
+    "precio": 590000,
+    "stock": 14,
+    "descripcion": "Buena opción para quienes trabajan largas horas y quieren un respaldo alto con más soporte para el cuello."
+  },
+  {
+    "nombre": "Biblioteca Baja de Madera",
+    "categoria": "Almacenamiento",
+    "precio": 470000,
+    "stock": 11,
+    "descripcion": "Combina almacenamiento con estética cálida, útil para recepciones o áreas donde también importa la imagen."
+  },
+  {
+    "nombre": "Escritorio en L para Esquina",
+    "categoria": "Escritorios",
+    "precio": 980000,
+    "stock": 9,
+    "descripcion": "Aprovecha espacios en esquina para tener más superficie de trabajo sin invadir el resto de la oficina."
+  },
+  {
+    "nombre": "Silla Taburete Alto para Recepción",
+    "categoria": "Sillas",
+    "precio": 240000,
+    "stock": 17,
+    "descripcion": "Ideal para mostradores o counters de atención donde se necesita una altura mayor a la de una silla normal."
+  },
+  {
+    "nombre": "Perchero de Pie Metálico",
+    "categoria": "Accesorios",
+    "precio": 95000,
+    "stock": 35,
+    "descripcion": "Un complemento sencillo para mantener ordenados abrigos y bolsos en la entrada de la oficina."
+  },
+  {
+    "nombre": "Papelera de Reciclaje 3 Compartimentos",
+    "categoria": "Accesorios",
+    "precio": 130000,
+    "stock": 28,
+    "descripcion": "Pensada para empresas que quieren facilitar la separación de residuos sin complicar la rutina del equipo."
+  }
+]
