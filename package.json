@@ -1,0 +1,14 @@
+{
+  "name": "centinela",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Asistente de atención al cliente con IA para Mobiliaria Andina (Reto Centinela).",
+  "scripts": {
+    "test": "node test/probar-consultas.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
